@@ -1,18 +1,18 @@
-As said before, the tools on openplotter default to connect to the pypilot on _localhost_. They can, however, be used on a _remote_ pypilot. This is useful when you want to connect to an attached tinypilot.
+Comme dit précédemment, les outils d'openplotter se connectent par défaut au pypilot sur _localhost_. Ils peuvent, cependant, être utilisés sur un pypilot _distant_. Ceci est utile lorsque vous voulez vous connecter à un pypilot attaché.
 
-This applies to the following scripts:
+Ceci s'applique aux scripts suivants :
+
 * pypilot_client [-s ip-address]
 * pypilot_client_wx [ip-address]
 * pypilot_calibration [ip-address]
 * pypilot_control [ip-address]
 * pypilot_scope [ip-address]
 
-After a successful connection to a remote pypilot, the IP address is stored in the file ~/.pypilot/pypilot_client.conf. Any subsequent invocation of any of the scripts above will default to that IP address. 
+Après une connexion réussie à un pypilot distant, l'adresse IP est enregistrée dans le fichier ~/.pypilot/pypilot_client.conf. Toute invocation ultérieure de l'un des scripts ci-dessus utilisera par défaut cette adresse IP. 
 
-For remote access, pypilot_client needs to be invoked with -s <IP-address>. For the other scripts, the -s switch is not needed.
+Pour un accès à distance, pypilot_client doit être invoqué avec -s <adresse IP>. Pour les autres scripts, le commutateur -s n'est pas nécessaire.
 
-Example:
-
+Exemple :
 ```
 # In this example, 10.10.10.2 is the address on the tinypilot
 pi@openplotter:~ $ pypilot_client -s 10.10.10.2
@@ -25,7 +25,7 @@ ap.heading_error = -2.158
 pi@openplotter:~ $ pypilot_calibration
 [...]
 ```
-This does not only apply for when you invoke these scripts from the command line, but also when you invoke them from the openplotter interface: from then on, your pypilot is the external one. If you ask me, this is a good example of how well-implemented a modular architecture can be.
+Cela ne s'applique pas seulement lorsque vous invoquez ces scripts à partir de la ligne de commande, mais aussi lorsque vous les invoquez à partir de l'interface openplotter : à partir de ce moment-là, votre pypilot est le pypilot externe. Si vous voulez mon avis, c'est un bon exemple de la manière dont une architecture modulaire peut être bien implémentée.
 ***
-[Step 13: SignalK connections >>>](Step-13-SignalK-connections)
+[Étape 13: connexions SignalK >>>](etape-13-connexions-signalk)
 

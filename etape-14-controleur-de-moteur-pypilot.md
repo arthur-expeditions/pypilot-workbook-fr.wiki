@@ -1,38 +1,38 @@
-This is for when you ordered a ready-made pypilot controller and it arrived. The question is: what next.
+C'est pour quand vous avez commandé un contrôleur pypilot prêt à l'emploi et qu'il est arrivé. La question est : quelle est la suite ?
 
-This is a 2019 model:
+Il s'agit d'un modèle de 2019 :
 
 <p align="center"><img width="70%" src="https://user-images.githubusercontent.com/17980560/111851755-d0c73700-8914-11eb-9e09-b276ef2d50cb.png"></p>
 
-This is how a 2021 model seems to looks like:
+Voici à quoi semble ressembler un modèle 2021 :
 
 <p align="center"><img width="70%" src="https://user-images.githubusercontent.com/17980560/111852080-f1dc5780-8915-11eb-87bc-e001f3aceaf1.png"></p>
 
-The 2019 model matches exactly the schematics on the pypilot site. 
+Le modèle 2019 correspond exactement aux schémas du site pypilot. 
 
-As you can see on the first picture, when you connect 12V to the motor controller, and you don't connect it to the raspberry, there is one led that will light up on the arduino. The colour might be green or red. This is the power led.
+Comme vous pouvez le voir sur la première image, lorsque vous connectez 12V au contrôleur du moteur, et que vous ne le connectez pas au raspberry, il y a une led qui s'allume sur l'arduino. La couleur peut être verte ou rouge. C'est la led d'alimentation.
 
-The 4 wire cable with a watertight connector should be connected to the raspberry as follows:
+Le câble à 4 fils avec un connecteur étanche doit être connecté au raspberry comme suit :
 
- Pypilot motor controller |  Raspberry pi
+ Contrôleur de moteur Pypilot | Raspberry pi
 -- | -- 
-Vcc  | 3V3 pin 1  
-RxD  | TxD pin 10
-TxD  | RxD pin 8
-Gnd  | Gnd pin 6
+Vcc | 3V3 pin 1  
+RxD | TxD pin 10
+TxD | RxD pin 8
+Gnd | Gnd pin 6
 
-Please note that RxD and TxD are crossed. This is a point-to-point connection, and for that you connect TxD to RxD and vice versa. I won't mention wire colours here, you must figure that out yourself. If you bought an IMU from the pypilot store it comes with a cable that matches the one from the pypilot motor controller.
+Veuillez noter que RxD et TxD sont croisés. Il s'agit d'une connexion point à point, et pour cela vous connectez TxD à RxD et vice versa. Je ne mentionnerai pas les couleurs des fils ici, vous devez le découvrir vous-même. Si vous avez acheté un IMU dans la boutique pypilot, il est livré avec un câble qui correspond à celui du contrôleur de moteur pypilot.
 
-Once hooked up to the raspberry, it is very likely that the RxD led on the arduino will burn continuously, in addition to the power led. This means that the UART has not been set up on your raspberry. 
+Une fois connecté au raspberry, il est très probable que la led RxD de l'arduino brûle continuellement, en plus de la led d'alimentation. Cela signifie que l'UART n'a pas été configuré sur votre raspberry. 
 
-To fix this, click Raspberry -> Preferences -> Raspberry Pi Configuration, click the Interfaces tab, check Serial Port, Uncheck Serial Console, Click OK, don't reboot yet.
+Pour corriger cela, cliquez sur Raspberry -> Préférences -> Configuration Raspberry Pi, cliquez sur l'onglet Interfaces, cochez Port série, décochez Console série, cliquez sur OK, ne redémarrez pas encore.
 
 <p align="center"><img width="70%" src="https://user-images.githubusercontent.com/17980560/111851375-2f8bb100-8913-11eb-9cb0-82ec5b7084d2.png"></p>
 
-Then, go to Raspberry->Openplotter->Serial, and click on UART. It will turn grey and beg for a reboot:
+Ensuite, allez dans Raspberry->Openplotter->Serial, et cliquez sur UART. Il deviendra gris et demandera un redémarrage :
 
 <p align="center"><img width="70%" src="https://user-images.githubusercontent.com/17980560/111850508-c7d46680-8910-11eb-94ab-4915599029fc.png"></p>
 
-After the reboot the RxD light on the arduino should be off. Then you can run pypilot on the console and check the output. You should see that it finds an arduino controller on the /dev/ttyAMA0 interface. At that point, the Rxd and Txd lights on the arduino should blink very quickly, like 4 blinks per second. All your pypilot user interfaces should indicate the presence of a motor controller.
+Après le redémarrage, le voyant RxD de l'arduino devrait être éteint. Ensuite, vous pouvez lancer pypilot sur la console et vérifier la sortie. Vous devriez voir qu'il trouve un contrôleur arduino sur l'interface /dev/ttyAMA0. À ce moment-là, les lumières Rxd et Txd de l'arduino devraient clignoter très rapidement, comme 4 clignotements par seconde. Toutes vos interfaces utilisateur de pypilot devraient indiquer la présence d'un contrôleur de moteur.
 
- * [Step 15: Understanding motor.ino](Step-15-Understanding-motor.ino)
+* [Étape 15 : Comprendre motor.ino](etape-15-comprendre-motor.ino)

@@ -17,7 +17,7 @@ sudo pip3 uninstall python-socketio python-engineio flask-socketio
 sudo pip3 install "flask-socketio<5" "python-socketio<5"
 ```
 
-> Note : si vous exécutez pypilot_web [à l'invite] (https://github.com/pypilotWorkbook/workbook/wiki/Step-8-Looking-under-the-hood-of-openplotter#running-pypilot-at-the-prompt), pour des raisons de débogage, il fonctionne sur le port 8000 au lieu de 8080, vous devez donc taper http://10.10.10.1:8000.
+> Note : si vous exécutez pypilot_web [en ligne de commandes](https://github.com/pypilotWorkbook/workbook/wiki/Step-8-Looking-under-the-hood-of-openplotter#running-pypilot-at-the-prompt), pour des raisons de débogage, il fonctionne sur le port 8000 au lieu de 8080, vous devez donc taper http://10.10.10.1:8000.
 
 ***
 [Étape 5 : l'interface du HAT >>>](etape-5-interface-du-hat)
