@@ -26,4 +26,4 @@ Enfin, il existe une interface pypilot très spéciale, qui prend la forme d'un 
 Ces quatre interfaces utilisateur ont donc toutes en commun de s'interfacer avec le système pypilot par le biais de ce module de tableau noir, qui fait partie du logiciel pypilot. Les véritables fonctions de pypilot sont définies par le logiciel pypilot ; les interfaces utilisateur ne font que les mettre à votre disposition. Il est donc temps de décrire ce que sont réellement ces fonctions pypilot.
 
 ***
-[Fonctions Pypilot >>>](Pypilot-functions)
+[Fonctions Pypilot >>>](fonctions-pypilot)

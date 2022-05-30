@@ -7,4 +7,4 @@ Pypilot est un _système_ de pilotage automatique. Il comporte plusieurs composa
 Après cela, nous décrirons tout à un niveau plus profond. Puis, avec deux niveaux de compréhension en poche, nous nous plongerons dans la réalité, en faisant fonctionner les choses et en comblant le fossé entre la réalité de base et la compréhension conceptuelle que nous sommes sur le point de construire. Après cela, vous aurez tout vu une fois, et nous pourrons alors avoir des chapitres un peu plus spécialisés pour les vrais amateurs de Pypilot.
 
 ***
-[Le composant logiciel >>>](The-software-component)
+[Le composant logiciel >>>](le-composant-logiciel)

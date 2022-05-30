@@ -17,4 +17,4 @@ Sur le site web pypilot.org et dans les conversations courantes, le contrôleur 
 ![image](https://user-images.githubusercontent.com/17980560/110975538-2b362580-8360-11eb-83a6-9a88921e6822.png)
 
 ***
-[Le composant interface utilisateur >>>](The-User-Interface-component)
+[Le composant interface utilisateur >>>](le-composant-interface-utilisateur)

@@ -71,4 +71,4 @@ Une option très spéciale est la case à cocher **Forward NMEA** dans le plugin
 Jusqu'à récemment, établir ces connexions de données externes avec des messages NMEA sur le port TCP 20220 était la seule option. Récemment, une option plus moderne est devenue disponible, et il s'agit de signalk. Je vous expliquerai plus tard ce qu'est signalk, mais si vous l'avez configuré correctement, toute la communication des données nautiques est automatiquement prise en charge. Du point de vue de pypilot, c'est une configuration zéro. Du point de vue de signalk, vous devez vous assurer que mdns est activé dans les paramètres du serveur, et vous devez approuver la demande d'accès dans le menu de sécurité de signalk.
 
 ***
-[Les étapes >>>](The-Steps)
+[Les étapes >>>](les-etapes)

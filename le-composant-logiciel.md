@@ -20,4 +20,4 @@ Pypilot fonctionne sous linux, mais il a été développé sur Raspbian, et la p
 Une autre distribution libre et gratuite qui inclut pypilot est **LysMarine BBN (Bare Boat Necessities) Edition** https://github.com/bareboat-necessities/lysmarine_gen.
 
 ***
-[Le composant matériel >>>](The-hardware-component)
+[Le composant matériel >>>](le-composant-materiel)

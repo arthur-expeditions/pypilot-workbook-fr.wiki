@@ -1,4 +1,3 @@
-Welcome to the pypilot-workbook-fr wiki!
 Ce document est une traduction du wiki ["PyPilot Workbook"](https://github.com/pypilot/workbook/wiki) que vous trouverez dans les [dépôts PyPilot](https://github.com/pypilot).
 
 À l'origine, ce site s'appelait Pypilot pour les nuls, mais cette connotation n'était pas appropriée. Pypilot n'est pas pour les nuls. Je dirais que construire un dispositif de pilotage automatique pour un navire, et lui confier votre vie et celle d'autres personnes, est le défi ultime pour un marin avec un penchant technique, et il ne doit pas être pris à la légère. Il ne s'agit pas d'un modèle réduit d'avion radio-commandé que vous pouvez faire s'écraser et dont vous pouvez rire avec vos amis. Il s'agit d'un appareil auquel vous devez pouvoir faire confiance lorsque vous franchissez un rail de nuit, par vent fort ; il doit maintenir votre bateau droit lorsque vous sortez de votre cockpit pour prendre un ris ou changer une voile.

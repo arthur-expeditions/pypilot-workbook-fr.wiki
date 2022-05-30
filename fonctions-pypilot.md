@@ -63,4 +63,4 @@ Une fois que pypilot sait quelle direction prendre, il reconnaît que le bateau 
 Nous terminerons cela plus tard.
 
 ***
-[Connexions des données >>>](Data-connections)
+[Connexions des données >>>](connexions-des-donnees)
