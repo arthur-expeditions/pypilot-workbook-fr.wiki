@@ -1,9 +1,11 @@
 Il existe deux types différents de connexions de données dans pypilot :
+
 * Les connexions internes
 * Les connexions externes
 
-## Connexions internes de données
-Auparavant, lorsque nous avons parlé des quatre interfaces utilisateur, nous avons mentionné ce système de tableau noir, que tous les modules logiciels de pypilot utilisaient pour la communication interne, et qui était utilisé par les interfaces utilisateur pour s'interfacer avec le système pypilot. Parlons un peu plus de ce système, puis oublions-le.
+## Connexions de données internes
+
+Auparavant, lorsque nous avons parlé des quatre interfaces utilisateur, nous avons mentionné ce système de tableau noir, que tous les modules logiciels de pypilot utilisaient pour la communication interne et qui était utilisé par les interfaces utilisateur pour s'interfacer avec le système pypilot. Parlons un peu plus de ce système, puis oublions-le.
 
 Ce système de tableau noir est en fait appelé pypilotServer et pypilotClient, si vous regardez sous le capot. Entre les modules logiciels, il y a une communication interprocessus qui est utilisée ; entre les interfaces utilisateurs et pypilotServer, c'est une connexion JSON TCP socket sur le port 23322. Les données stockées dans pypilotServer sont à la fois très volatiles et très persistantes : elles contiennent des valeurs d'assiette et de cap qui changent à 10 Hz, mais aussi des éléments de configuration qui sont presque fixes. Le pypilotServer stocke les valeurs périodiquement dans un fichier sur le pypilotServer, c'est ainsi qu'elles survivent aux redémarrages.
 
