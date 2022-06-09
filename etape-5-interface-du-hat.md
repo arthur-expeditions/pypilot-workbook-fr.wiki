@@ -1,10 +1,10 @@
-Pour activer l'interface, tapez `sudo systemctl enable pypilot_hat`.
+Pour activer l'interface du HAT, tapez `sudo systemctl enable pypilot_hat`.
 
-Pour la faire fonctionner sans le chapeau, éditez `/etc/systemd/system/pypilot_hat.service` et changez '44444' en 'none'.
+Pour la faire fonctionner sans le HAT, éditez `/etc/systemd/system/pypilot_hat.service` et changez `44444` en `none`.
 
 Cela devrait ressembler à ceci :
 
-```
+```bash
 pi@openplotter:~/pypilot $ pypilot_hat none
 have gpio for raspberry pi
 loading config file: /home/pi/.pypilot/hat.conf
@@ -27,8 +27,8 @@ apply ('gpio23', 0) 168451.776797443
 
 Notez que l'interface web au port :33333 a un délai de démarrage de 30 secondes.
 
-Si vous n'avez pas de capteur infrarouge, mettez pi.ir à False dans ~/.pypilot/hat.conf
-
+Si vous n'avez pas de capteur infrarouge, mettez `pi.ir` à `False` dans `~/.pypilot/hat.conf`.
 
 ***
+
 [Étape 6 : Le contrôleur Arduino >>>](etape-6-le-controleur-arduino)
